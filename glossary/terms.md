@@ -137,7 +137,7 @@ See also: *Galaxy (Element 1)*, *Governing Entity*, *Resource Namespace*
 
 ## Clarity (Principle 1)
 
-The first of LEBOSS's five Foundation Principles. Clarity requires that every part of a business system — including people, brands, workflows, data, and integrations — has a clearly defined role and place within the LEBOSS hierarchy, with no ambiguity about ownership, accountability, or access scope.
+The first of LEBOSS's five Foundation Principles. Clarity requires that every part of a business system — including people, brands, workflows, data, and integrations — has a clearly defined role and place within the LEBOSS hierarchy, with no ambiguity about identity, ownership, accountability, or access scope.
 
 ---
 
